@@ -1,6 +1,6 @@
 {
   "name": "oikos-addon",
-  "version": "2.6.123",
+  "version": "2.6.124",
   "private": true,
   "type": "module",
   "engines": {

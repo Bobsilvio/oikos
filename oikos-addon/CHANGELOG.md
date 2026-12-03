@@ -6,6 +6,18 @@ Versioning follows [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [2.6.124] - 2026-12-03
+
+### Fixed
+- **Cards no longer come with sensors already selected.** Some defaults
+  pointed to the developer's own entities (inverter, car, robot vacuum,
+  weather), so new cards showed sensors you don't have. Fields now start
+  empty; weather and vacuum fall back to the first one found in your home.
+
+### Added
+- **An X next to "Change"** in every entity field clears the selected
+  entity, in built-in cards and in store cards that use the standard picker.
+
 ## [2.6.123] - 2026-11-22
 
 ### Fixed
